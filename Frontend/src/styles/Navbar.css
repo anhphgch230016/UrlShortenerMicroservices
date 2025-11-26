@@ -1,0 +1,117 @@
+.navbar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar-logo:hover {
+  opacity: 0.9;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navbar-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+  font-weight: 500;
+}
+
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-username {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navbar-btn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.navbar-btn-logout {
+  background: white;
+  color: #667eea;
+}
+
+.navbar-btn-logout:hover {
+  background: #f3f4f6;
+  transform: translateY(-1px);
+}
+
+.navbar-btn-login {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.navbar-btn-login:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.navbar-btn-register {
+  background: white;
+  color: #667eea;
+}
+
+.navbar-btn-register:hover {
+  background: #f3f4f6;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    gap: 8px;
+  }
+
+  .navbar-link {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .navbar-username {
+    display: none;
+  }
+}
